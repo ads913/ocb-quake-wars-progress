@@ -1,0 +1,114 @@
+[
+  {
+    "date": "2026-12-30",
+    "milestone": "B43",
+    "title": "Real Satellite Command Maps, Vehicle Weapons & Soft Smoke",
+    "summary": "The in-game Command Map, Limbo screen, and circular radar minimap now show the real 1024x1024 Quake Wars satellite maps read straight from the original game files in memory — every road, building, bridge, and coastline lines up pixel-for-pixel with every objective and spawn point across all three maps. All 13 Pacific vehicles now have playable weapons with authentic sounds, tracers, and explosions. Crater and vehicle smoke now uses soft cloud-shaped billboards instead of hard spheres. Limbo now shows spawn points by real location name instead of generic numbered slots. 355 FPS average across the full 3-map Pacific Campaign with 31 bots.",
+    "fps_avg": 355,
+    "images": ["tl_b43_titan.jpg", "tl_b43_commandmap.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B42",
+    "title": "Real Audio, Clickable Menus & Vehicle HUD",
+    "summary": "Real Quake Wars music and weather ambience now stream from the original game files in memory — the main theme plays on the menu, each map has its own outdoor soundscape (coastal rain on Volcano, desert wind on Canyon, running water on Sewer), and all 13 vehicles have engine sounds that pitch-shift with speed. Both the Main Menu and Limbo screen are now fully mouse-clickable. Driving any vehicle shows a proper Vehicle HUD with speed, hull health, drive mode, and damage state. The sniper and railgun scopes are now clean and uncluttered. 356 FPS average across all three maps.",
+    "fps_avg": 356,
+    "images": ["tl_b42_menu.jpg", "tl_b42_veh.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B41",
+    "title": "Real Trees, Biome Terrain & Volcano Rain",
+    "summary": "Canyon now has all 171 real Quake Wars ash trees, dead trees, and bushes placed at their exact original map positions. Sewer has all 656 Japanese trees, tall pines, and shrubs. All three maps paint their ground using real biome data — Volcano contrasts pale sand against dark volcanic basalt, Canyon shows warm sandstone and roads, Sewer shows lush alpine valley grass. Volcano gains gentle coastal rain that stops indoors and rising smoke plumes at all five real crater sites. 358 FPS average with 31 bots.",
+    "fps_avg": 358,
+    "images": ["tl_b41_volcano.jpg", "tl_b41_sewer.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B40",
+    "title": "In-Memory Weapon Audio, Rotating Radar & Water Polish",
+    "summary": "Real Quake Wars audio now plays for every weapon reload, HE charge arming, defibrillator revives, supply pickups, and turret drops — decoded from the original game files without extracting a single file. The circular radar now shows a live rotating overhead satellite terrain map. Canyon and Volcano water is smooth instead of a tiled grid pattern. Strogg artillery pieces are now readable with proper dark metal and orange conduits. Bot team callouts are live in the quick-chat feed. 365 FPS average.",
+    "fps_avg": 365,
+    "images": ["tl_b40_minimap.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B38",
+    "title": "Full HUD, Limbo, Scoreboard & Command Map",
+    "summary": "The complete Quake Wars heads-up display is now in place: mission pill with amber diamond and timer, circular rotating radar, kill feed, health and ammo panels. Pressing Tab opens the side-by-side GDF vs Strogg scoreboard. N or M opens the Command Map alongside the live 3D map. L opens the Limbo respawn screen with team cards, class buttons, and a Deploy button. V opens the nine-slot quick-chat menu. 359 FPS on Sewer.",
+    "fps_avg": 359,
+    "images": ["tl_b38_hud.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B37",
+    "title": "Real Gun Sounds, Tracers & 2D Sniper Scopes",
+    "summary": "Every class weapon now plays its real Quake Wars gunshot and bullet-impact sounds, loaded directly from the original game files. Weapons fire with crisp muzzle flashes and faction-tinted tracers: warm gold for GDF rounds, emerald plasma bolts for Strogg, cyan beams for the Railgun. Aiming down sights with the Sniper Rifle or Railgun switches into a full-screen 2D optical scope. All synced online with zero desyncs at 150 ms ping.",
+    "fps_avg": 361,
+    "images": ["tl_b37_scope.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B34",
+    "title": "Artillery, Rocket Artillery, Mortar & All Class Deployables",
+    "summary": "All missing class deployables are now in the game for both players and bots. GDF Field Ops can call in the Artillery Gun, Rocket Artillery, and Hammer SSM. Strogg Oppressors can deploy the Plasma Mortar, Rail Howitzer, and Dark Matter Cannon. GDF Covert Ops place Third Eye cameras that spot enemies onto the radar. Strogg Infiltrators can toss a Teleporter beacon. Bots use all of these automatically during matches with strict anti-spam limits. 359 FPS on Sewer with 31 bots.",
+    "fps_avg": 359,
+    "images": ["tl_b34_beach.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B39",
+    "title": "Opening Fly-Over & Main Menu",
+    "summary": "Starting the game now plays a smooth 6.5-second widescreen camera fly-over of Volcano with the project title, fading into a dark steel Main Menu over the live map. The menu offers Play Offline with Bots (full 3-map Pacific Campaign or any single map), Host or Join Online, Settings (mouse sensitivity, FOV, audio volume, graphics preset), and Quit. All options tested online at 150 ms ping.",
+    "fps_avg": null,
+    "images": ["tl_b42_menu.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B35",
+    "title": "Building Textures Fixed Across All Three Maps",
+    "summary": "Every opaque white building surface is gone across all three maps. Rust and grime decals now render as transparent staining over real concrete walls. Volcano's exterior buildings show dark weathered industrial concrete and steel. Windows are dark smoky glass. Canyon's cliffs match warm terracotta sandstone. Sewer's hillsides and water match the cool alpine valley. All above 300 FPS with 31 bots.",
+    "fps_avg": 365,
+    "images": []
+  },
+  {
+    "date": "2026-12-29",
+    "milestone": "B30.7",
+    "title": "Real Objective Models & Capturable Forward Spawns",
+    "summary": "Every objective on all three maps now uses its real Quake Wars model and changes visibly as it is hacked, built, armed, or destroyed. All eight capturable forward spawn points are live — hold Use to capture, watch the HUD progress circle fill, see the spawn screen switch team colours. Bots actively capture and recapture forward spawns during matches. Full campaign at 365 FPS with zero legacy placeholder soldiers.",
+    "fps_avg": 365,
+    "images": []
+  },
+  {
+    "date": "2026-12-29",
+    "milestone": "B30",
+    "title": "Real Deployables, Moving Vehicles & Damage Effects",
+    "summary": "All deployables and pickups now show their real Quake Wars models. All 13 Pacific vehicles move with proper wheel spin, rotor rotation, and turret articulation — with correct physics for wheeled, tracked, hover, flying, boat, and walker types. Turrets and deployables slump when damaged, smoke and spark as damage deepens, and collapse into charred burning wrecks when destroyed. All 13 vehicles escalate through damage states to their real wreck hulls. 274 FPS average across the full campaign.",
+    "fps_avg": 274,
+    "images": ["tl_b30_deploy.jpg"]
+  },
+  {
+    "date": "2026-12-29",
+    "milestone": "B29",
+    "title": "Real Soldiers, Vehicles & Class Graphics",
+    "summary": "All ten GDF and Strogg classes now render with their real Quake Wars armour, helmets, glowing visors, backpacks, and class weapons. All 13 Pacific vehicles use their real models and textures. Players hold real animated first-person weapons and tools. Everything is loaded directly from the original game files at runtime — zero files extracted or redistributed. 275 FPS average across the full campaign with 31 bots.",
+    "fps_avg": 275,
+    "images": ["tl_b29_gdf.jpg"]
+  },
+  {
+    "date": "2026-12-28",
+    "milestone": "B27",
+    "title": "Online Listen Server Play",
+    "summary": "Two players can now play together over a local network or internet connection. The host runs the full match with 30 bots while the client joins, moves smoothly, and shoots with solid hit registration — tested at 150 ms ping and 1% packet loss with zero desyncs. The host keeps one second of recent positions and rewinds by up to 150 ms so shots feel fair at higher latency.",
+    "fps_avg": null,
+    "images": ["tl_b27_bots.jpg"]
+  },
+  {
+    "date": "2026-12-23",
+    "milestone": "B1",
+    "title": "Project Kickoff — Pacific Campaign, Three Maps",
+    "summary": "The OCB Quake Wars Revival project is set up and running. The Pacific Campaign — Canyon, Sewer, and Volcano — is chosen as the starting set of three maps. The developer begins building the Unreal Engine 5 codebase, loading original game data strictly in memory from the player's own Steam install, with zero game files extracted or redistributed.",
+    "fps_avg": null,
+    "images": []
+  }
+]
