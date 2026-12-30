@@ -473,6 +473,107 @@ a:hover {
   opacity: 1;
 }
 
+/* ===== NAV CTA BUTTON ===== */
+.nav-links .nav-cta {
+  color: #d97706;
+  border: 1px solid rgba(217, 119, 6, 0.45);
+  border-radius: 3px;
+  padding: 5px 13px;
+}
+
+.nav-links .nav-cta:hover {
+  color: #0c0c0c;
+  background: #d97706;
+  border-color: #d97706;
+}
+
+/* ===== SUGGEST BUTTON ===== */
+.suggest-btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #d97706;
+  color: #0c0c0c;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 10px 22px;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.suggest-btn:hover {
+  background: #f59e0b;
+  color: #0c0c0c;
+}
+
+.suggest-note {
+  font-size: 0.72rem;
+  color: #666660;
+  margin-top: 8px;
+}
+
+/* ===== SUGGESTIONS LIST ===== */
+.suggestions-empty {
+  color: #7a7a72;
+  font-size: 0.95rem;
+  padding: 40px 0;
+}
+
+.suggestion-card {
+  background: #141414;
+  border: 1px solid #272727;
+  border-radius: 4px;
+  padding: 18px 24px;
+  margin-bottom: 10px;
+}
+
+.suggestion-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+.suggestion-area {
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #d97706;
+  border: 1px solid rgba(217, 119, 6, 0.5);
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.suggestion-date {
+  color: #666660;
+  font-size: 0.74rem;
+}
+
+.suggestion-status {
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 2px;
+}
+
+.status-new        { background: #0f2340; color: #60a5fa; }
+.status-planned    { background: #0e2a18; color: #4ade80; }
+.status-done       { background: #1e1e1e; color: #9ca3af; }
+.status-not-planned { background: #2a0f0f; color: #f87171; }
+
+.suggestion-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #e0e0d8;
+  line-height: 1.45;
+}
+
 /* ===== FOOTER ===== */
 .site-footer {
   margin-top: 80px;

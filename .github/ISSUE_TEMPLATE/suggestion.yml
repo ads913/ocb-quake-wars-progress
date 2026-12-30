@@ -1,0 +1,46 @@
+name: Suggest an improvement
+description: Share an idea for the project — please do not include personal information.
+title: ""
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for the project? Share it here.
+
+        **Please do not include personal information** in your suggestion — no real names, email addresses, phone numbers, or links to personal profiles.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which part of the project does this relate to?
+      options:
+        - Graphics
+        - Maps
+        - Weapons
+        - Vehicles
+        - Bots
+        - HUD & menus
+        - Sound
+        - Website
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: short-title
+    attributes:
+      label: Short title
+      description: A one-line summary of your suggestion
+      placeholder: e.g. Add more bot difficulty settings
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe your idea in as much detail as you like
+    validations:
+      required: true
