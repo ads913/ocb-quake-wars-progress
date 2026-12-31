@@ -1,6 +1,14 @@
 [
   {
     "date": "2026-12-31",
+    "milestone": "C1",
+    "title": "Quality Pass: Terrain Colour, Weapon Sights, Sounds, Bots & Equipment",
+    "summary": "Nine improvements land across all three maps in the C1 Quality Pass. Terrain on each map now uses a coloured detail layer drawn from the original map data — dark basalt and volcanic ash for Volcano, terracotta and red clay for Canyon, alpine grass and forest green for Sewer. Weapon sights are redesigned with a glass-vignette lens and larger class-tuned reticles. The GPMG's metallic-clipping sound is fixed, and each map gains two extra ambient audio layers (ocean waves and wind for Volcano, desert loops for Canyon, birdsong and foliage for Sewer). Vehicles now pass through small props without getting stuck. Bots spread more widely and rotate positions every 20 seconds to avoid clustering. Flyer drones and artillery shells no longer dominate the sky. Weapon choice in Limbo lets each class pick from multiple loadouts, and the proficiency tree now matches the original Quake Wars class-specific perks. 265 FPS average with 31 bots.",
+    "fps_avg": 265,
+    "images": []
+  },
+  {
+    "date": "2026-12-31",
     "milestone": "B45.10",
     "title": "Graphics Polish, Terrain Seals & Volcano Beach Obstacles",
     "summary": "All three maps received a detailed graphics pass: Canyon's reservoir is now warm olive-brown desert murk, Sewer's lighting is upgraded to crisp alpine Pacific daylight, and Volcano's railings and fences no longer show pink-red bleed. An ACES filmic tone curve and upgraded ambient occlusion apply across all three maps. Terrain edge seams are sealed so players can no longer fall through or walk off the map. Volcano's beach gains authentic concrete hedgehog barriers and angled wooden stakes. 265 FPS average with 31 bots.",
