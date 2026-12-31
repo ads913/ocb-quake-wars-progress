@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-31",
+    "milestone": "B45.10",
+    "title": "Graphics Polish, Terrain Seals & Volcano Beach Obstacles",
+    "summary": "All three maps received a detailed graphics pass: Canyon's reservoir is now warm olive-brown desert murk, Sewer's lighting is upgraded to crisp alpine Pacific daylight, and Volcano's railings and fences no longer show pink-red bleed. An ACES filmic tone curve and upgraded ambient occlusion apply across all three maps. Terrain edge seams are sealed so players can no longer fall through or walk off the map. Volcano's beach gains authentic concrete hedgehog barriers and angled wooden stakes. 265 FPS average with 31 bots.",
+    "fps_avg": 265,
+    "images": ["tl_b4510_volcano_beach.jpg", "tl_b4510_canyon_bridge.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.9",
+    "title": "Team Chat, Fireteam Manager & Authentic Quick-Chat Voice",
+    "summary": "Three live chat channels are now active: global, team, and fireteam, each with its own colour-coded feed and a live typing bar. The Fireteam Command screen lets the player create a squad, invite friendly bots, and promote a Fireteam Leader. All 18 original Quake Wars quick-chat voice lines for GDF and Strogg play from the game files in memory when the voice menu is used. 233 FPS.",
+    "fps_avg": 233,
+    "images": ["tl_b45_9_chat.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.8",
+    "title": "Full Equipment Sweep: Lightning Pistol, Flyer Drone, Grenades & More",
+    "summary": "Every GDF and Strogg class now carries a full six-slot equipment loadout. The Strogg Lightning Pistol fires crackling blue arcs, the Infiltrator's Flyer Hive launches homing explosive drones, and both sides have sidearms, melee weapons, four grenade types, and class-specific heavy weapons including the GDF LAW rocket launcher and Strogg Obliterator. Proximity landmines and the Oppressor Force Shield are also live. Bots actively use all of this in combat. 216 FPS average in live 30-bot combat.",
+    "fps_avg": 216,
+    "images": ["tl_b45_8_lightning.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.7",
+    "title": "Weapon Muzzle Flashes, Surface Impacts & Visible Hit Reactions",
+    "summary": "Every weapon now has its own distinct muzzle flash, tracer effect, and unique switch, reload, and sights sounds loaded from the game files in memory. Hitting metal, stone, dirt, wood, or water sprays directional sparks with matching surface impact sounds. Shooting a bot or player triggers a visible body flinch, a brief movement stagger, an armor-spark burst at the hit point, and authentic GDF and Strogg pain audio, all synced online. 156–246 FPS in live 30-bot combat.",
+    "fps_avg": 201,
+    "images": ["tl_b45_7_hit_react.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.6",
+    "title": "Full Progression: XP, Proficiency Stars, Ranks & Career Save",
+    "summary": "Earning XP in any offline match or campaign now works across all eight authentic Quake Wars categories, unlocking four proficiency stars per category with active player perks such as faster sprint, extra health, and improved medpacks. Players are promoted through 11 GDF and Strogg military ranks with live HUD toasts for each unlock. All progress saves automatically and the full eight-category breakdown appears in the Limbo Rewards tab.",
+    "fps_avg": null,
+    "images": ["tl_b45_6_progression.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.5",
+    "title": "Every Menu Now Responds to Mouse and Keyboard First Click",
+    "summary": "The main menu, offline play screen, host/join, settings, Limbo, scoreboard, command map, quick chat, and deployable menu all respond immediately to the very first mouse click. Limbo and the command map gained a mouse-clickable close button, quick chat slots 1–9 are clickable, and pressing Escape steps back cleanly through open menus instead of quitting.",
+    "fps_avg": null,
+    "images": ["tl_b45_5_menu.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.4",
+    "title": "Weapon ADS Sights, Clear Assault Rifle Optic & AR HUD Polish",
+    "summary": "The previously blank GDF Medic Assault Rifle sight is fixed: the 3D lens now renders as crystal-clear anti-reflective glass with the holographic reticle aligned dead-center. Every class weapon on both teams has a dedicated aim-down-sights reticle — reflex holo, tritium optic, ghost-ring bead, 4× mil-dot, cyber chevron, plasma rails, spread ring, or 4× cyber scope depending on the weapon. The Assault Rifle also gains a 20-pip segmented ammo bar and a 3-round burst fire mode toggle. 222 FPS average.",
+    "fps_avg": 222,
+    "images": ["tl_b45_4_ads.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.2d",
+    "title": "Missing Map Structures, Correct Spawn Directions & Clean Match Starts",
+    "summary": "All large missing structures are now placed across all three maps: Canyon gains 17 huge buildings including the GDF Command Post, Strogg Domihub, and bridge superstructure; Sewer gains 8 including the EMP Disruptor building; Volcano gains 4. Player spawn points now face outward toward the action on all three maps. Cloud ground shadows are removed and every fresh match starts with zero pre-placed turrets. 263 FPS average with 31 bots.",
+    "fps_avg": 263,
+    "images": ["tl_b45_2d_structures.jpg"]
+  },
+  {
+    "date": "2026-12-31",
+    "milestone": "B45.2c",
+    "title": "Authentic Per-Map Vehicle Roster from Game Data",
+    "summary": "Vehicle spawn pads are now read directly from each map's original game data in memory. Volcano's four Platypus gunboats are the only vehicles on that map as intended. Canyon has 30 vehicle pads with 24 live at match start, unlocking more as stages advance. Sewer has 22 pads with 18 live at match start. All vehicles respawn 25 seconds after being destroyed. 264 FPS average with 31 bots.",
+    "fps_avg": 264,
+    "images": ["tl_b45_2c_platypus.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B45.2b",
+    "title": "Bots Spread Across 7 Lanes with 9 Live Combat Jobs",
+    "summary": "Bot squads on all three maps now spread across seven separate road and corridor lanes with live overtake steering so bots step aside instead of single-filing. Teams divide into up to nine distinct jobs simultaneously: objective work, flanks, sniper overwatch, deployable operations, fire support, medic runs, MCP escort, and forward-spawn capture. Bots actively strafe, take cover, and retreat when wounded. Normal offline matches from the main menu now spawn all 30 combat bots. 231 FPS average.",
+    "fps_avg": 231,
+    "images": ["tl_b45_2b_bots.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B45.3",
+    "title": "Maps Colour & Detail Overhaul Across All Three Maps",
+    "summary": "All three maps now paint their terrain from the real artist-painted Quake Wars map textures upsampled to 2048×2048 in memory, replacing the flat procedural ground. Panoramic distant mountain rings frame every map. Sewer gains autumn-gold Japanese foliage, Canyon gains sunlit ash trees, and water on both Canyon and Volcano is smoother and more realistic. Additional world props from the original map data are placed on Volcano and Sewer. UE5 ambient occlusion and contact shadows are upgraded across all three maps. 272 FPS average with 31 bots.",
+    "fps_avg": 272,
+    "images": ["tl_b45_3_canyon.jpg", "tl_b45_3_sewer.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B45.2",
+    "title": "Clean Call-In: No Flare & Authentic Confirmation Sound",
+    "summary": "Calling in any turret, artillery piece, or radar no longer drops a flare or ground marker — the ground stays completely clear while the sky-drop delivers the deployable from above. Every accepted call-in now plays the original Quake Wars short electronic confirmation beep, loaded from the game files in memory. The Medic's supply drop marker still works normally. 222–254 FPS.",
+    "fps_avg": 238,
+    "images": ["tl_b45_2_no_flare.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B45.1",
+    "title": "Authentic 4-Cell Deployable Footprint & Placement Grid",
+    "summary": "Every turret, artillery piece, and radar now uses the original Quake Wars 2×2 block of four grid squares for placement. Each square lights up individually in bright green if clear or red if blocked by terrain, trees, vehicles, buildings, zone edges, or another deployable, and placement is only allowed when all four squares are clear. Bots use the exact same 2×2 rule on the server. 263 FPS average with 31 bots.",
+    "fps_avg": 263,
+    "images": ["tl_b45_1_2x2.jpg", "tl_b45_1_sewer.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B44",
+    "title": "Original-Style Deploy Zones with Terrain Grid & Map Contours",
+    "summary": "Holding the Deploy Tool now projects a subtle terrain-only grid onto the ground: friendly deployable areas show a faint green tint and thin glowing borders, the aimed square lights up brightly with four white arrows and a turret or artillery hologram, and vehicles, crates, buildings, and trees are never painted. The Command Map, Limbo, and circular radar also display live glowing green and red deploy-zone borders. 277 FPS average across all three maps.",
+    "fps_avg": 277,
+    "images": ["tl_b44_deploy_grid.jpg", "tl_b44_canyon_grid.jpg"]
+  },
+  {
+    "date": "2026-12-30",
+    "milestone": "B32",
+    "title": "Headless Dedicated Server",
+    "summary": "The game now supports a standalone headless dedicated server that handles all bots and game logic, freeing the client to run nearly twice as fast online — around 258–278 FPS compared with around 125 FPS on a listen server. Two players can join simultaneously alongside 30 bots with 92–100% hit registration and zero desyncs even at 150 ms ping and 1% packet loss. 356 FPS average across the full 3-map Pacific Campaign.",
+    "fps_avg": 356,
+    "images": []
+  },
+  {
     "date": "2026-12-30",
     "milestone": "B43",
     "title": "Real Satellite Command Maps, Vehicle Weapons & Soft Smoke",
