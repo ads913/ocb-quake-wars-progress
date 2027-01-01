@@ -1,6 +1,46 @@
 [
   {
     "date": "2027-01-01",
+    "milestone": "C1.10",
+    "title": "Bot Combat AI: Reactive Fighting, Multi-Route Spreading & Sewer Blast Door Fix",
+    "summary": "Bots on all three maps now spread across multiple routes — Sewer's single-file rate dropped from 19.8% to 2.8%, Canyon squad spacing widened, and Volcano matches jumped from zero gunfights to 204 shots and 5 kills per two-minute round. When a bot is shot it immediately snaps around, sidesteps into cover, and returns fire within a second. The Sewer tunnel blast door now renders as heavy weathered dark steel. 185 FPS average with 31 bots.",
+    "fps_avg": 185,
+    "images": ["c1_10_bots_showcase.jpg"]
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.9",
+    "title": "Sewer Visual Overhaul: Concrete Plazas, Snowy Alpine Peaks & Fixed Indoor Cables",
+    "summary": "Sewer's EMP plaza and dam spillway deck now render as clean weathered grey concrete instead of a lime-green wash, the high alpine mountain rim shows patchy snow ridges over dark rocky crags, and the giant white-sheet artifacts in the Controls Room are replaced with crisp industrial power cables. 174 FPS average with 31 bots.",
+    "fps_avg": 174,
+    "images": ["c1_9_sewer_overview.jpg"]
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.8",
+    "title": "Authentic Limbo Screen: Real Icons, Correct Weapon Loadouts & Bot Variety",
+    "summary": "The Limbo respawn screen is redesigned with real Quake Wars team emblems, class icons, and weapon silhouettes loaded from the game files in memory. All 10 classes now have their correct primary weapon choices — picking a weapon in Limbo equips the actual 3D model, sights, fire rate, and sounds when you deploy. Bots now spawn with varied, role-appropriate loadouts. 185 FPS average with 31 bots.",
+    "fps_avg": 185,
+    "images": ["c1_8_limbo.jpg"]
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.7",
+    "title": "Artillery Salvos, Smoke Contrails, Multi-Layer Explosions & 3D Audio",
+    "summary": "All six GDF and Strogg artillery weapons now fire real curved multi-shell salvos with continuous billowing smoke contrails, 3D incoming whistles, and layered explosions — blazing soft fireballs, towering charcoal smoke columns, expanding ground shockwave rings, and flying embers. Every artillery piece has distinct salvo patterns and authentic 3D sounds loaded from the game files. 185 FPS average with 31 bots.",
+    "fps_avg": 185,
+    "images": ["c1_7_artillery_showcase.jpg"]
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.6",
+    "title": "First-Person Vehicle Cockpits: Real Interiors, Glowing Dashboards & 3D Instruments",
+    "summary": "All 12 vehicles now show authentic first-person cockpit interiors with real weathered metal frames, glowing dashboard LEDs, and crisp backlit 3D instrument screens loaded from the game files in memory. Windshield glass is crystal-clear with no foggy mirror effect, and GDF vehicles display an aviation-style attitude and compass panel. 185 FPS average in-cockpit.",
+    "fps_avg": 185,
+    "images": ["c1_6_anansi_cockpit.jpg", "c1_6_cockpits_grid.jpg"]
+  },
+  {
+    "date": "2027-01-01",
     "milestone": "C1.5",
     "title": "3D Positional Audio: Explosions, Rockets and Vehicle Engines",
     "summary": "Grenade, rocket, drone and proximity mine explosions now play from their actual position in 3D space — an explosion across the map sounds distant and one nearby is loud, instead of every blast playing at the same volume regardless of range. Bot-driven vehicles now produce authentic engine sounds heard in 3D for all 10 vehicle types; previously only the player's own vehicle made any engine noise. 265 FPS average across all three maps.",
