@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-01",
+    "milestone": "C1.5",
+    "title": "3D Positional Audio: Explosions, Rockets and Vehicle Engines",
+    "summary": "Grenade, rocket, drone and proximity mine explosions now play from their actual position in 3D space — an explosion across the map sounds distant and one nearby is loud, instead of every blast playing at the same volume regardless of range. Bot-driven vehicles now produce authentic engine sounds heard in 3D for all 10 vehicle types; previously only the player's own vehicle made any engine noise. 265 FPS average across all three maps.",
+    "fps_avg": 265,
+    "images": []
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.3",
+    "title": "Bot Shot Audio, Weapon Reverb Echo and Distant Battle Sounds",
+    "summary": "Bot weapons now play correct 3D-positional gunfire sounds that pan and fade with distance up to 40 metres, replacing complete silence for all bot weapons. Every player weapon shot gains a quiet reverb echo tail layered under the muzzle crack — the same technique the original game used to give weapons a heavy, reverberant feel. Random weapon fire from 150–400 m away plays continuously in the background so the battlefield always sounds active even when your area is quiet. 278 FPS average across all three maps.",
+    "fps_avg": 278,
+    "images": []
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.2",
+    "title": "Canyon and Volcano Visual Overhaul, 3D Weapon Sights and FPS Boost",
+    "summary": "Canyon's ground is now dusty tan with a clear grey road running from GDF base to Strogg base, replacing the blotchy orange look with invisible roads. Volcano's beach reads as pale coastal sand contrasting against dark volcanic rock. All weapon sights now render their reticle inside the true 3D sight housing glass rather than as a flat overlay drawn on the screen. Average FPS on the full 31-bot Volcano test rose from 170 to 185 at 1080p. 185 FPS average.",
+    "fps_avg": 185,
+    "images": ["c1_2_canyon_road.jpg", "c1_2_sewer_base.jpg"]
+  },
+  {
     "date": "2026-12-31",
     "milestone": "C1",
     "title": "Quality Pass: Terrain Colour, Weapon Sights, Sounds, Bots & Equipment",
