@@ -1,6 +1,38 @@
 [
   {
     "date": "2027-01-01",
+    "milestone": "C1.28",
+    "title": "Volcano Eruption: Orange-Red Glow, Lava Rivers & Snow Contrast",
+    "summary": "Volcano now has a dramatic active eruption visible from every position on the map. The summit blazes orange-red, lava streaks mark the dark volcanic slope, and an ash plume rises from the crater. Standing on the beach, the eruption glow fills the sky behind the facility. Snow patches cover the high ground and flat caldera areas, contrasting against the dark volcanic terrain. 162 FPS average with 31 bots.",
+    "fps_avg": 162,
+    "images": ["c1_28_volcano_beach_eruption.jpg", "c1_28_volcano_eruption_overview.jpg"]
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.26",
+    "title": "Canyon Terrain Overhaul: Warm Sandy Ground, Terracotta Cliffs & Seamless Texture",
+    "summary": "Canyon's flat ground is now warm sandy tan and the steep cliff faces show warm terracotta colouring with visible horizontal sandstone strata, replacing the blotchy orange-red look across the map. A texture fix eliminates the repeating grid pattern that was visible at close range on flat roads and concrete pads. The map reads as a real desert canyon from any viewpoint.",
+    "fps_avg": null,
+    "images": ["c1_26_canyon_terrain.jpg"]
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.17",
+    "title": "Campaign Weapon Gating: Locked Weapons in Class Selection Until Earned",
+    "summary": "In a campaign, weapons that require a proficiency star to unlock now appear greyed out in the class selection screen with a label showing what is needed. Clicking a locked weapon plays a soft denied sound with no change in selection. In standalone or practice mode all weapons remain fully available, matching the original game's behaviour.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-01",
+    "milestone": "C1.11",
+    "title": "Persistent Blast Craters, Explosion Screen-Shake & Online Multiplayer Verified",
+    "summary": "Artillery shells, rockets, grenades, and mines now sear persistent charred blast craters into the ground with glowing molten cracks that pulse and cool over 4.5 seconds before fading. Standing near an incoming strike triggers heavy seismic screen-shake that scales with how close the blast lands. Full two-player online multiplayer was verified at 150 ms ping alongside 30 bots with solid hit registration and zero desyncs. 185 FPS average with 31 bots.",
+    "fps_avg": 185,
+    "images": ["c1_11_craters_showcase.jpg"]
+  },
+  {
+    "date": "2027-01-01",
     "milestone": "C1.10",
     "title": "Bot Combat AI: Reactive Fighting, Multi-Route Spreading & Sewer Blast Door Fix",
     "summary": "Bots on all three maps now spread across multiple routes — Sewer's single-file rate dropped from 19.8% to 2.8%, Canyon squad spacing widened, and Volcano matches jumped from zero gunfights to 204 shots and 5 kills per two-minute round. When a bot is shot it immediately snaps around, sidesteps into cover, and returns fire within a second. The Sewer tunnel blast door now renders as heavy weathered dark steel. 185 FPS average with 31 bots.",
