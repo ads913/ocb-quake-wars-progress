@@ -1,5 +1,77 @@
 [
   {
+    "date": "2027-01-02",
+    "milestone": "C1.47",
+    "title": "All Strogg Classes Get the Blaster as a Sidearm",
+    "summary": "Every Strogg class now carries the Blaster Pistol as a sidearm available on key 6. The Technician and Constructor can press key 6 a second time to switch to the Lightning Pistol instead, and key 9 returns to the primary weapon at any time. All ten Strogg classes were tested with both weapons.",
+    "fps_avg": null,
+    "images": ["c1_47_sidearm.jpg"]
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.46",
+    "title": "GDF Soldier Gets the Assault Rifle Back as a Primary Choice",
+    "summary": "The GDF Soldier's weapon selection in Limbo now correctly offers the GPMG, Rocket Launcher, and Assault Rifle with 30 rounds. The chosen weapon is kept after dying and respawning, and when joining a match already in progress — previously the Assault Rifle was missing from the list and the selected weapon could be overwritten on respawn.",
+    "fps_avg": null,
+    "images": ["c1_46_limbo_soldier.jpg"]
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.45",
+    "title": "Anti-Missile Turrets and Shield Generators Deployed by Engineers and Constructors",
+    "summary": "GDF Engineers can now deploy an Anti-Missile Turret and Strogg Constructors can deploy a Shield Generator — both shoot down incoming enemy artillery shells mid-air before they reach the ground. Both models use the real Quake Wars assets and were visually verified on Canyon alongside live 30-bot artillery fire. 171 FPS average with 30 bots.",
+    "fps_avg": 171,
+    "images": ["c1_45_turrets.jpg", "c1_45_intercept.jpg"]
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.44",
+    "title": "Strogg Lacerator and Hyperblaster Aim-Down-Sights Centred",
+    "summary": "The Strogg Technician's Lacerator and the Strogg Aggressor's Hyperblaster were sitting far to the right of screen when aiming down sights. Both weapons now sit dead-centre with no arm or shoulder clipping visible from any angle.",
+    "fps_avg": null,
+    "images": ["c1_44_lacerator_ads.jpg"]
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.43",
+    "title": "Volcano Stage 1 Security Console Hack Now Completes Reliably",
+    "summary": "Strogg Infiltrator bots were never completing the Stage 1 security console hack on Volcano, preventing Stage 2 from opening. Four causes were identified and fixed: Infiltrators teleporting back to the beach instead of holding the console, pathfinding to the wall rather than the console floor, breaking off mid-hack when defenders were nearby, and broken voiceover paths. A full 31-bot match confirmed the Infiltrator held the console for 18 seconds and advanced to Stage 2.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.41+C1.42",
+    "title": "Bots Drive Vehicles on Canyon and Sewer; Soldier and Aggressor Weapon Choices Corrected",
+    "summary": "Bots on Canyon and Sewer now board and drive vehicles including Mantis jeeps and Husky trucks — previously all bots walked on those two maps despite the vehicle navigation grids being in place. The GDF Soldier now picks from two weapons only (GPMG or Rocket Launcher) and the Strogg Aggressor from two only (Hyperblaster or Obliterator), matching the original game. 163 FPS average in a 30-bot Volcano match.",
+    "fps_avg": 163,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.39+C1.40",
+    "title": "Strogg Spawn Hosts Added and 43 Spawn Points Face the Right Direction",
+    "summary": "Strogg Technicians can now convert a downed GDF soldier into a Spawn Host — a small marker that lets the next Strogg respawn appear at the front line instead of base. GDF can shoot the marker down before it is used (200 HP). Separately, 43 spawn points on Volcano and Canyon that previously left players facing walls now face toward the enemy team's area.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.37+C1.38",
+    "title": "All Ten Class Upgrade Trees Corrected and Strogg Health-to-Ammo Swap Added",
+    "summary": "Every class upgrade tree now matches the original game — the Soldier's first upgrade unlocks faster rocket lock-on, the Medic's unlocks a larger medkit, the Engineer's unlocks the grenade launcher at star one, and all other class-specific perk effects and star levels are corrected for all ten classes. The Strogg health-to-ammo swap mechanic is restored: pressing + trades 25 health for 25 ammo, and pressing - reverses the trade. 176 FPS average with 31 bots.",
+    "fps_avg": 176,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.36",
+    "title": "Volcano Eruption: Natural Proportions Replace the Hovering Orange Disc",
+    "summary": "The lava glow blobs on Volcano's summit were 150 to 360 metres wide each, making the eruption read as a flat orange oval floating above the mountain from any play position. They are now 22 to 50 metres each and repositioned to the south slope, so the eruption reads as a natural volcanic feature: a subtle warm glow at the crater mouth, a dark grey smoke column rising from the summit, and small lava markings visible on the back slope.",
+    "fps_avg": null,
+    "images": ["c1_36_volcano_beach.jpg", "c1_36_volcano_overview.jpg"]
+  },
+  {
     "date": "2027-01-01",
     "milestone": "C1.28",
     "title": "Volcano Eruption: Orange-Red Glow, Lava Rivers & Snow Contrast",

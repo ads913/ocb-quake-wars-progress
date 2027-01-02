@@ -31,6 +31,152 @@
 
     <div class="timeline">
 
+      <!-- C1.47 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.47</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>All Strogg Classes Get the Blaster as a Sidearm</h3>
+          <p>
+            Every Strogg class now carries the Blaster Pistol as a sidearm available on key 6. The Technician and Constructor, which both already carry the Lightning Pistol, can press key 6 a second time to switch between the Blaster and the Lightning Pistol. Pressing key 9 at any time returns to the primary weapon. All ten Strogg classes were tested with both weapons in a live match.
+          </p>
+          <div class="tl-images">
+            <img src="img/c1_47_sidearm.jpg" alt="Strogg Constructor on Volcano holding the Lightning Pistol sidearm &mdash; the weapon HUD shows the Lightning Pistol equipped as a sidearm with the Strogg Blaster listed as the alternate option below">
+          </div>
+        </div>
+      </div>
+
+      <!-- C1.46 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.46</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>GDF Soldier Gets the Assault Rifle Back as a Primary Choice</h3>
+          <p>
+            The GDF Soldier&rsquo;s weapon selection in Limbo now correctly lists the GPMG, Rocket Launcher, and Assault Rifle with 30 rounds. The chosen weapon is kept after dying and respawning, and when joining a match already in progress &mdash; previously the Assault Rifle was missing from the list and the selected weapon could be silently overwritten on respawn.
+          </p>
+          <div class="tl-images">
+            <img src="img/c1_46_limbo_soldier.jpg" alt="Limbo class selection screen on Volcano showing the GDF Soldier with three primary weapon choices: GPMG, Rocket Launcher, and Assault Rifle, against the satellite Command Map background">
+          </div>
+        </div>
+      </div>
+
+      <!-- C1.45 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.45</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>Anti-Missile Turrets and Shield Generators Deployed by Engineers and Constructors</h3>
+          <p>
+            GDF Engineers can now deploy a GDF Anti-Missile Turret and Strogg Constructors can deploy a Shield Generator &mdash; both shoot down incoming enemy artillery shells mid-air before they reach the ground. Both models use the real Quake Wars assets loaded from the original game files in memory, and were visually verified on Canyon alongside live 30-bot artillery fire. An untextured leg bug on the GDF turret was found and fixed during the visual check.
+          </p>
+          <span class="tl-fps">171 FPS avg &mdash; 30 bots</span>
+          <div class="tl-images">
+            <img src="img/c1_45_turrets.jpg" alt="GDF Anti-Missile Turret and Strogg Shield Generator deployed side by side on Canyon &mdash; both mounted on angled legs with weapon housings raised, warm desert terrain in the background">
+            <img src="img/c1_45_intercept.jpg" alt="Canyon sky with an anti-missile shell streaking upward to intercept an incoming artillery projectile mid-air, smoke trail visible from the ground launch point below">
+          </div>
+        </div>
+      </div>
+
+      <!-- C1.44 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.44</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>Strogg Lacerator and Hyperblaster Aim-Down-Sights Centred</h3>
+          <p>
+            The Strogg Technician&rsquo;s Lacerator and the Strogg Aggressor&rsquo;s Hyperblaster were sitting far to the right of screen when aiming down sights. Both weapons now sit dead-centre with no arm or shoulder clipping visible from any angle, matching the original game&rsquo;s aim position for those classes.
+          </p>
+          <div class="tl-images">
+            <img src="img/c1_44_lacerator_ads.jpg" alt="Strogg Technician aiming down the Lacerator&rsquo;s cyber optic sight &mdash; the reticle sits dead-centre on screen with the Sewer industrial corridor visible through the lens">
+          </div>
+        </div>
+      </div>
+
+      <!-- C1.43 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.43</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>Volcano Stage 1 Security Console Hack Now Completes Reliably</h3>
+          <p>
+            Strogg Infiltrator bots on Volcano were never completing the Stage 1 security console hack, which meant Stage 2 never opened in bot matches. Four causes were identified and fixed: Infiltrators teleporting back to the beach instead of holding the console, pathfinding to the wall rather than the floor in front of the console, breaking off mid-hack when defenders were nearby, and broken voiceover file paths preventing hack acknowledgement. A full 31-bot match confirmed a Strogg Infiltrator held the console for the full 18 seconds, completed the hack, and advanced the match to Stage 2.
+          </p>
+        </div>
+      </div>
+
+      <!-- C1.41+C1.42 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.41+C1.42</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>Bots Drive Vehicles on Canyon and Sewer; Soldier and Aggressor Weapon Choices Corrected</h3>
+          <p>
+            Bots on Canyon and Sewer now board and drive vehicles including Mantis jeeps and Husky trucks &mdash; previously bots walked everywhere on those two maps despite full vehicle navigation grids being in place; a single guard in the movement code was blocking vehicle use. The GDF Soldier&rsquo;s spawn weapon choice is corrected to two options only (GPMG or Rocket Launcher) and the Strogg Aggressor&rsquo;s to two options only (Hyperblaster or Obliterator), matching the original game; both classes were previously offering four choices including weapons from other classes.
+          </p>
+          <span class="tl-fps">163 FPS avg &mdash; 30-bot Volcano match</span>
+        </div>
+      </div>
+
+      <!-- C1.39+C1.40 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.39+C1.40</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>Strogg Spawn Hosts Added and 43 Spawn Points Face the Right Direction</h3>
+          <p>
+            Strogg Technicians can now convert a downed GDF soldier into a Spawn Host &mdash; a small dark spike marker on the ground that lets the next Strogg respawn appear at the front line instead of returning to base. GDF players can shoot the marker (200 HP) to destroy it before it is used. Separately, 43 spawn points on Volcano and Canyon that previously left players facing walls or terrain now face toward the enemy team&rsquo;s side of the map.
+          </p>
+        </div>
+      </div>
+
+      <!-- C1.37+C1.38 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.37+C1.38</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>All Ten Class Upgrade Trees Corrected and Strogg Health-to-Ammo Swap Added</h3>
+          <p>
+            Every class upgrade tree now matches the original game &mdash; the Soldier&rsquo;s first upgrade unlocks faster rocket lock-on rather than extra max health, the Medic&rsquo;s unlocks a larger medkit, the Engineer&rsquo;s unlocks the grenade launcher attachment at star one, the Field Ops&rsquo; unlocks a scoped rifle, and the Covert Ops&rsquo; unlocks the silenced SMG. All other class-specific perk effects and star levels for all ten classes are corrected. The Strogg health-to-ammo swap mechanic is restored: pressing + trades 25 health for 25 ammo, and pressing &minus; reverses the trade. Both trades require enough health or ammo to complete (minimum 1 HP, minimum 25 ammo).
+          </p>
+          <span class="tl-fps">176 FPS avg &mdash; 31 bots</span>
+        </div>
+      </div>
+
+      <!-- C1.36 -->
+      <div class="timeline-entry">
+        <div class="tl-left">
+          <span class="tl-badge">C1.36</span>
+          <span class="tl-date">2 Jan<br>2027</span>
+        </div>
+        <div class="tl-right">
+          <h3>Volcano Eruption: Natural Proportions Replace the Hovering Orange Disc</h3>
+          <p>
+            The lava glow blobs on Volcano&rsquo;s summit were 150 to 360 metres wide each, making the eruption read as a flat orange oval floating above the mountain from any play position across the beach, bunker area, and approach routes. They are now 22 to 50 metres each and repositioned to the south slope, so the eruption reads as a natural volcanic feature: a subtle warm glow at the crater mouth, a dark grey smoke column rising from the summit, and small lava markings visible on the back slope. The sky above the mountain is now a cool grey-blue rather than orange-washed.
+          </p>
+          <div class="tl-images">
+            <img src="img/c1_36_volcano_beach.jpg" alt="Volcano beach looking inland from the snow-covered foreground &mdash; dark Strogg spires and concrete obstacles in the snow, the facility and dark mountain behind, grey smoke rising from the summit">
+            <img src="img/c1_36_volcano_overview.jpg" alt="Aerial overview of the Volcano island &mdash; dark volcanic mountain with a small orange crater glow at the summit, snow on the caldera and lower slopes, facility buildings at the base, and grey sea beyond">
+          </div>
+        </div>
+      </div>
+
       <!-- C1.28 -->
       <div class="timeline-entry">
         <div class="tl-left">
