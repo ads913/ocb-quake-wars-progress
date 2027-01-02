@@ -1,6 +1,62 @@
 [
   {
     "date": "2027-01-02",
+    "milestone": "C1.62",
+    "title": "Limbo 3D Soldier Preview Framing Fixed; Epic Benchmark at 185.5 FPS",
+    "summary": "The Limbo class selection 3D soldier preview now shows the full soldier from head to boots, brightly lit from the front — previously the camera aimed at the knees in darkness. An official Epic-quality benchmark on Volcano with 31 bots confirmed 185.5 FPS average (1% low 161.9 FPS) at 1920×1080 and 156.6 FPS average at 2560×1080 ultrawide, both well above the 120 FPS performance target.",
+    "fps_avg": 186,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.61",
+    "title": "GDF Covert Ops Now Carries Both EMP and Smoke Grenades",
+    "summary": "An earlier change had accidentally replaced the GDF Covert Ops class's EMP grenade with a smoke grenade. The class now correctly carries both — press key 4 to equip EMP, press again to toggle to smoke — matching the original game. GDF Covert Ops bots also use both grenade types in combat. The Strogg Infiltrator keeps its Scrambler EMP grenade as before.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.60",
+    "title": "Strogg Spawn Hosts, Health/Ammo Swap and Force Shields Fully Tested",
+    "summary": "Human Strogg Technicians can now convert a fallen GDF soldier into a Spawn Host using the Stroyent Tool, allowing the next Strogg respawn to appear at the front line. GDF Medics — player and bot — can destroy nearby enemy Spawn Hosts with the defibrillator. The main-keyboard = and - keys now trigger the Strogg health-to-ammo swap alongside the numpad keys. The Oppressor Force Shield upgrades to 600 HP at the second proficiency star, confirmed from the original game files.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.59",
+    "title": "All Ten Class Upgrade Trees Complete: 37 of 40 Perks Now Active",
+    "summary": "Every class-specific upgrade effect across all ten GDF and Strogg classes is now active for both human players and bots in campaign mode. Highlights include self-arming mines for four-star Engineers and Constructors, silent footsteps and faster disguises for Strogg Infiltrators, personal radar jamming for four-star GDF Covert Ops, and longer-range radars for Covert Ops and Infiltrators. Three upgrades requiring new targeting or weapon systems remain deferred.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.57+C1.58",
+    "title": "Campaign Weapon Gates for Bots; Soldier and Aggressor Upgrade Effects Active",
+    "summary": "Bots in campaign mode now follow the same weapon unlock rules as human players — a zero-star Engineer bot will not use the grenade launcher and a zero-star Field Ops will not use the scoped rifle. The GDF Soldier's Level 2 upgrade now adds an extra heavy weapon magazine and the Level 4 upgrade gives a 5% movement speed bonus when carrying a heavy weapon, both active for human players and bots in campaign.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.55+C1.56",
+    "title": "Volcano Stage 2 Fixed: East Floor Preserved and Transformer Path Cleared",
+    "summary": "Two separate issues were preventing the Strogg team from ever completing Stage 2 on Volcano. Opening the east breach door was also removing the terrain mesh beneath it, causing bots to fall through the floor — the ground is now retained when the door opens. Separately, bots approaching the transformer building were looping back at a junction and had no navigation path through the building interior; seven new waypoints and a routing fix now guide attackers from the ramp down to the transformer floor. Stage 2 now completes reliably in testing for the first time.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.54",
+    "title": "Sewer Bots Now Complete All Three Objectives",
+    "summary": "Sewer bot attackers were failing to build the EMP device in Stage 1 — all assigned workers were stopped at a single exposed bend in the approach corridor. A second route through the building now lets the team bypass the bottleneck. In testing with the full bot roster the team built the EMP, detonated the south grate, and hacked the controls to win — the full sequence completing end-to-end for the first time.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
     "milestone": "C1.53",
     "title": "Objective Voice Announcements on All Three Maps",
     "summary": "Every objective event on all three maps now triggers a real voice announcement — charges planted and disarmed on Volcano, Canyon, and Sewer, stage completions, and match results — using faction-appropriate GDF and Strogg audio from the original game files. Previously only two Volcano events had voice lines.",
