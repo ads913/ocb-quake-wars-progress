@@ -1,6 +1,54 @@
 [
   {
     "date": "2027-01-02",
+    "milestone": "C1.53",
+    "title": "Objective Voice Announcements on All Three Maps",
+    "summary": "Every objective event on all three maps now triggers a real voice announcement — charges planted and disarmed on Volcano, Canyon, and Sewer, stage completions, and match results — using faction-appropriate GDF and Strogg audio from the original game files. Previously only two Volcano events had voice lines.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.52",
+    "title": "Volcano Eruption Reworked: Mushroom Plume and Brighter Lava",
+    "summary": "The eruption column at Volcano's summit now spreads from a narrow stem to a broad cap up to 250 metres wide with natural wind lean, replacing the nearly-cylindrical shape. Lava blobs on the slope are 2.5× brighter so the orange-red glow reads clearly from the beach and every other position on the map.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.51",
+    "title": "Campaign Weapon Gates: Engineer Grenade Launcher and Field Ops Scoped Rifle Locked Until First Star",
+    "summary": "In a campaign, the GDF Engineer's grenade launcher and the GDF Field Ops' scoped assault rifle now appear greyed out in class selection and are unavailable until the first proficiency star is earned in that class. In standalone or practice mode, all weapons remain fully available.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.50",
+    "title": "Limbo Screen Shows a Rotating 3D Soldier Preview",
+    "summary": "Selecting a class in the Limbo respawn screen now shows a small rotating 3D soldier in the top-right corner of the Role tab, lit and animated to match the selected class and team. The preview runs on demand so it only renders while the Limbo Role tab is open, keeping performance unaffected during a live match.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.49",
+    "title": "GDF Covert Ops Now Throw Smoke Grenades",
+    "summary": "The GDF Covert Ops class now throws smoke grenades that billow out into an expanding cloud lasting 8 seconds, providing cover for teammates crossing open ground. Previously, the Covert Ops class was incorrectly throwing an EMP instead. The Strogg Infiltrator keeps its EMP scrambler grenade.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
+    "milestone": "C1.48",
+    "title": "Class Upgrade Perks Now Active: Faster Repairs, Bigger Medpacks, Extra Ammo",
+    "summary": "Three class upgrade perks that were previously display-only stubs are now fully active. The GDF Engineer's Level 2 upgrade increases repair speed by 25%, the Medic's Level 1 upgrade makes medpacks heal 25% more, and the Field Ops' Level 2 upgrade adds an extra magazine of ammo. Both the player and bots benefit from all three effects.",
+    "fps_avg": null,
+    "images": []
+  },
+  {
+    "date": "2027-01-02",
     "milestone": "C1.47",
     "title": "All Strogg Classes Get the Blaster as a Sidearm",
     "summary": "Every Strogg class now carries the Blaster Pistol as a sidearm available on key 6. The Technician and Constructor can press key 6 a second time to switch to the Lightning Pistol instead, and key 9 returns to the primary weapon at any time. All ten Strogg classes were tested with both weapons.",
